@@ -1,6 +1,17 @@
-# Build Folders (you can keep bin if you'd like, to store dlls and pdbs)
-bin
-obj
+# Build folders
+bin/
+obj/
 
-# mstest test results
-TestResults
+# MSTest results
+TestResults/
+
+# Visual Studio user-specific state and signing material
+*.suo
+*.user
+*.pfx
+*.p12
+*.snk
+*.p7b
+*.p7c
+*.cer
+*.crt
